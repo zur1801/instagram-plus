@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Plus",
+  "version": "1.5.2",
+  "description": "Seekbar for Instagram videos plus copy-embed-link, download and copy-image buttons next to Share.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["instagram-plus.user.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "instagram-plus@local",
+      "strict_min_version": "128.0"
+    }
+  }
+}
