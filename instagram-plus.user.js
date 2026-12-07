@@ -1,12 +1,16 @@
 // ==UserScript==
 // @name         Instagram Plus — seekbar, embed link, download, copy image
 // @namespace    igplus.local
-// @version      1.5.2
+// @version      1.5.3
 // @description  Firefox-style seekbar on Instagram videos, buttons next to Share (embed link, download, copy image), and sort any profile's reels by views/likes/comments.
 // @match        https://www.instagram.com/*
 // @run-at       document-start
 // @grant        none
 // @inject-into  page
+// @sandbox      raw
+// @homepageURL  https://github.com/zur1801/instagram-plus
+// @updateURL    https://raw.githubusercontent.com/zur1801/instagram-plus/main/instagram-plus.user.js
+// @downloadURL  https://raw.githubusercontent.com/zur1801/instagram-plus/main/instagram-plus.user.js
 // @noframes
 // ==/UserScript==
 

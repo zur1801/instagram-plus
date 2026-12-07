@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Instagram Plus",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "Seekbar for Instagram videos plus copy-embed-link, download and copy-image buttons next to Share.",
   "content_scripts": [
     {

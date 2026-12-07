@@ -10,8 +10,8 @@
 
 ## Install
 
-**Firefox, permanent (recommended):** install [Violentmonkey](https://addons.mozilla.org/firefox/addon/violentmonkey/) → its dashboard → `+` → *New* → paste the contents of `instagram-plus.user.js` → Save.
-(Or drag the `.user.js` file into the Violentmonkey dashboard.)
+**Userscript (recommended, auto-updates):** install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/), then open
+**[https://raw.githubusercontent.com/zur1801/instagram-plus/main/instagram-plus.user.js](https://raw.githubusercontent.com/zur1801/instagram-plus/main/instagram-plus.user.js)** and click *Install*. The manager checks this URL for new versions automatically.
 
 **Firefox, as an extension (temporary, needs Firefox 128+):** `about:debugging#/runtime/this-firefox` → *Load Temporary Add-on…* → pick `manifest.json`. Removed when Firefox restarts (unsigned extensions can't be installed permanently on release Firefox).
 
